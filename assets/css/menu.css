@@ -1,0 +1,82 @@
+.container-menu {
+  width: 90%;
+  margin: 30px auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #d32f2f;
+  margin-bottom: 20px;
+}
+
+.form-menu {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.form-menu input,
+.form-menu select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+.btn-back {
+  background: #333;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  background: #000;
+}
+
+.btn-tambah {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-tambah:hover {
+  background-color: #b71c1c;
+}
+
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.menu-table th {
+  background-color: #f44336;
+  color: white;
+}
+
+.menu-table td, .menu-table th {
+  text-align: center;
+  padding: 8px;
+}
+
+.btn-hapus {
+  color: #fff;
+  background: #e53935;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-hapus:hover {
+  background: #b71c1c;
+}
